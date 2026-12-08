@@ -1,0 +1,12 @@
+# Maven build output
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# macOS system files
+.DS_Store
+
+# Generated process logs
+DOORS_PROCESS_LOG_*
